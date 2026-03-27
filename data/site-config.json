@@ -1,0 +1,55 @@
+{
+  "siteName": "Azegon SMP",
+  "tagline": "Modern Minecraft survival. Community events. Good vibes only.",
+  "discordUrl": "https://discord.gg/z2Cc5pQb6b",
+  "server": {
+    "host": "138.201.142.118",
+    "port": 25692
+  },
+  "hero": {
+    "title": "Welcome to Azegon SMP",
+    "subtitle": "Minecraft Java 1.21+ survival with community-driven events.",
+    "primaryCtaText": "Join Server",
+    "secondaryCtaText": "Join Discord"
+  },
+  "aboutText": "Azegon SMP is a 1.21+ Minecraft Java server built for players who love building, exploring, and grinding together. Expect friendly community management, recurring events, and a server that stays stable when you’re online.",
+  "features": [
+    {
+      "title": "Community Events",
+      "description": "Monthly build contests, seasonal quests, and special drops for active members."
+    },
+    {
+      "title": "1.21+ Survival",
+      "description": "Vanilla-style survival with quality-of-life tweaks and a focus on gameplay."
+    },
+    {
+      "title": "Performance First",
+      "description": "Optimized for smooth gameplay so you can enjoy every session."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What version is the server?",
+      "a": "Minecraft Java 1.21+."
+    },
+    {
+      "q": "How do I join?",
+      "a": "Use `138.201.142.118:25692` in your Minecraft multiplayer server list, or click “Join Server”."
+    },
+    {
+      "q": "Is there a Discord?",
+      "a": "Yes. Join the community on Discord using the button in the header or hero section."
+    }
+  ],
+  "footerText": "© 2026 Azegon SMP. All rights reserved.",
+  "colors": {
+    "primary": "#22c55e",
+    "secondary": "#7c3aed",
+    "accent": "#38bdf8",
+    "backgroundTint": "#07121a"
+  },
+  "images": {
+    "hero": "/hero-default.svg"
+  }
+}
+
